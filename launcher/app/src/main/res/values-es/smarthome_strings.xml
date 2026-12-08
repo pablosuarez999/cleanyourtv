@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="smarthome_title">Home Assistant</string>
+    <string name="smarthome_setup_help">Importa un archivo JSON privado con tu servidor, token y entidades elegidas. Los controles aparecen tras configurarlo. Guarda el archivo en privado y usa HTTPS fuera de tu red local.</string>
+    <string name="smarthome_import">Importar archivo de configuración</string>
+    <string name="smarthome_not_configured">Sin configurar · no hay conexión activa</string>
+    <string name="smarthome_enabled_status">Activada · %1$d controles · %2$s</string>
+    <string name="smarthome_disabled_status">Desactivada · %1$d controles guardados · %2$s</string>
+    <string name="smarthome_weather_off">tiempo sin configurar</string>
+    <string name="smarthome_weather_on">tiempo configurado</string>
+    <string name="smarthome_enable">Activar conexión</string>
+    <string name="smarthome_disable">Desactivar conexión</string>
+    <string name="smarthome_remove">Eliminar conexión guardada</string>
+    <string name="smarthome_remove_message">¿Eliminar el token y los controles guardados en este launcher? No cambia los dispositivos de Home Assistant ni el archivo de configuración original.</string>
+    <string name="smarthome_done">Listo</string>
+    <string name="smarthome_importing">Leyendo configuración…</string>
+    <string name="smarthome_imported">Configuración importada. Vuelve al inicio para ver los controles.</string>
+    <string name="smarthome_import_failed">No se ha podido importar. Comprueba el formato JSON y el límite de 32 KiB. La configuración anterior no ha cambiado.</string>
+    <string name="smarthome_no_picker">Esta TV no tiene selector de archivos del sistema. Usa la importación mediante ADB documentada.</string>
+    <string name="smarthome_saved">Ajuste de conexión guardado.</string>
+    <string name="smarthome_save_failed">No se ha podido guardar el cambio.</string>
+    <string name="smarthome_removed">Conexión guardada eliminada.</string>
+</resources>

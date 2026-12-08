@@ -1,0 +1,51 @@
+{
+  "url": "https://homeassistant.example",
+  "token": "REPLACE_WITH_YOUR_OWN_TOKEN",
+  "weather_entity": "weather.example",
+  "entities": [
+    {
+      "id": "light.example_light",
+      "name": "Light",
+      "icon": "mdi:light-recessed",
+      "effects_enabled": false
+    },
+    {
+      "id": "light.example_strip",
+      "name": "LED strip",
+      "icon": "mdi:led-strip-variant"
+    },
+    {
+      "id": "light.example_group",
+      "name": "Light group",
+      "icon": "mdi:lightbulb-group",
+      "visible_when": [
+        {"entity_id": "light.example_light", "state": "on"},
+        {"entity_id": "light.example_strip", "state": "on"}
+      ]
+    },
+    {
+      "id": "cover.example_cover",
+      "name": "Cover",
+      "icon": "mdi:window-shutter"
+    },
+    {
+      "id": "switch.example_switch",
+      "name": "Switch",
+      "icon": "mdi:power",
+      "confirm_off": true
+    },
+    {
+      "id": "remote.example_remote",
+      "name": "Remote",
+      "icon": "mdi:soundbar",
+      "device": "example_device",
+      "default_command": "power",
+      "commands": [
+        {"command": "power", "label": "Power"},
+        {"command": "volume_up", "label": "Volume up"},
+        {"command": "volume_down", "label": "Volume down"},
+        {"command": "reset", "label": "Reset", "confirm": true}
+      ]
+    }
+  ]
+}

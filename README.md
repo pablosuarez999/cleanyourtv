@@ -1,3 +1,26 @@
+# CleanYourTV · Home Assistant edition
+
+A community fork with an optional native smart-home row, built for a TV remote.
+Connect your own Home Assistant instance and choose the controls, names, icons and
+conditional groups. No household configuration or credentials are included.
+
+- Lights: on/off, brightness, colours, white temperature and supported WLED effects.
+- Covers, switches and learned remote commands, with configurable confirmations.
+- Weather beside the clock, conditional light groups and circular D-pad navigation.
+- Configuration import from the launcher, private credential storage, and no
+  background polling when you leave Home.
+
+**[Setup and configuration →](docs/HOME_ASSISTANT.md)** ·
+**[Example configuration →](docs/home-assistant.example.json)**
+
+The original [CleanYourTV](https://github.com/Gathin23/cleanyourtv) remains the base of
+this fork. This edition adds opt-in network access for Home Assistant; the upstream
+reference launcher intentionally has no network access. The original documentation
+below describes upstream and its TV tools. For this fork's controls and installation
+differences, use the guide above.
+
+---
+
 <p align="center">
   <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Your TV, minus the ads. Strip the bloatware from any Android TV or Google TV over Wi-Fi and replace the ad-filled home screen with a clean launcher that looks like an Apple TV. No root, no cable, nothing uninstalled, and a one-line restore." width="800"></a>
 </p>

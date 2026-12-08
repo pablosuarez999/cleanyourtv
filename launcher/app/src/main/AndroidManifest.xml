@@ -8,6 +8,8 @@
     <uses-feature android:name="android.hardware.location.gps" android:required="false" />
 
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Optional Home Assistant integration: only the server configured by the user. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <!-- Needed since Android 10 to read the Wi-Fi network name for the network pill. Never requested at
          runtime: build-and-install grants it with pm grant, so lint's Android 12 "ask for COARSE with
@@ -71,6 +73,9 @@
         android:banner="@drawable/banner"
         android:theme="@style/Theme.TvHome"
         android:allowBackup="false"
+        android:fullBackupContent="@xml/smarthome_backup_rules"
+        android:dataExtractionRules="@xml/smarthome_data_extraction_rules"
+        android:networkSecurityConfig="@xml/smarthome_network"
         android:localeConfig="@xml/locales_config">
 
         <activity
@@ -96,6 +101,11 @@
 
         <activity
             android:name=".LauncherSettingsActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="landscape" />
+        <activity
+            android:name=".smarthome.SmartHomeSettingsActivity"
             android:exported="false"
             android:excludeFromRecents="true"
             android:screenOrientation="landscape" />
@@ -185,6 +195,12 @@
         <provider
             android:name=".ThemeProvider"
             android:authorities="${applicationId}.theme"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS" />
+
+        <provider
+            android:name=".smarthome.ConfigProvider"
+            android:authorities="${applicationId}.smarthome.config"
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
 

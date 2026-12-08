@@ -1,5 +1,16 @@
 # AGENTS.md
 
+## Home Assistant fork scope
+
+This repository's `home-assistant` branch is an independent, opt-in Home Assistant
+edition. Its native control row, network permission and test-only JSON dependency
+are intentional fork features; do not propose them as an upstream core PR.
+Follow [docs/HOME_ASSISTANT.md](docs/HOME_ASSISTANT.md) for this edition. Preserve
+the upstream Home guard, disable/restore safeguards and private-data exclusions.
+The fork's release APK gate is 576 KiB (upstream remains 512 KiB). All other
+applicable testing and safety guidance below still applies. Never commit actual
+connection JSON, tokens, ADB keys, signing keys, household identifiers or APKs.
+
 Instructions for coding agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot and others) working in
 this repository. People should start with [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md);
 this file repeats their rules in the form an agent needs, and links to them for the detail.

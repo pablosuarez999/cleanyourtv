@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="smarthome_title">Home Assistant</string>
+    <string name="smarthome_setup_help">Import a private JSON file with your server, token and chosen entities. Controls appear only after configuration. Keep the file private and use HTTPS when connecting outside your local network.</string>
+    <string name="smarthome_import">Import configuration file</string>
+    <string name="smarthome_not_configured">Not configured · no connection is active</string>
+    <string name="smarthome_enabled_status">Enabled · %1$d controls · %2$s</string>
+    <string name="smarthome_disabled_status">Disabled · %1$d saved controls · %2$s</string>
+    <string name="smarthome_weather_off">weather not configured</string>
+    <string name="smarthome_weather_on">weather configured</string>
+    <string name="smarthome_enable">Enable connection</string>
+    <string name="smarthome_disable">Disable connection</string>
+    <string name="smarthome_remove">Remove saved connection</string>
+    <string name="smarthome_remove_message">Remove the saved token and controls from this launcher? Home Assistant devices and the original configuration file will not be changed.</string>
+    <string name="smarthome_done">Done</string>
+    <string name="smarthome_importing">Reading configuration…</string>
+    <string name="smarthome_imported">Configuration imported. Return Home to see your controls.</string>
+    <string name="smarthome_import_failed">Could not import this file. Check the JSON format and the 32 KiB limit. Your previous configuration is unchanged.</string>
+    <string name="smarthome_no_picker">This TV has no system file picker. Use the documented ADB configuration import instead.</string>
+    <string name="smarthome_saved">Connection setting saved.</string>
+    <string name="smarthome_save_failed">Could not save this change.</string>
+    <string name="smarthome_removed">Saved connection removed.</string>
+</resources>

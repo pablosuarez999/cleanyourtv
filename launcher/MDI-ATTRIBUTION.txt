@@ -1,0 +1,4 @@
+Material Design Icons by Pictogrammers / Templarian
+Source: https://github.com/Templarian/MaterialDesign-SVG
+Official icon paths converted to Android vector drawable resources.
+License: see MDI-LICENSE.txt (icons Apache 2.0).

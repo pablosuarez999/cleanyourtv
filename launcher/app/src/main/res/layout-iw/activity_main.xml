@@ -252,6 +252,16 @@
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
                         android:baselineAligned="true">
+                        <ImageView
+                            android:id="@+id/smartHomeWeather"
+                            android:layout_width="38dp"
+                            android:layout_height="38dp"
+                            android:layout_gravity="bottom"
+                            android:layout_marginEnd="14dp"
+                            android:layout_marginBottom="11dp"
+                            android:focusable="false"
+                            android:visibility="gone" />
+
                         <TextClock
                             android:id="@+id/ampm"
                             android:layout_width="wrap_content"
@@ -383,6 +393,18 @@
                 android:descendantFocusability="afterDescendants" />
         </FrameLayout>
     </LinearLayout>
+
+    <!-- Optional controls share the same space as the default-language Home layout. -->
+    <FrameLayout
+        android:id="@+id/smartHomeHost"
+        android:layout_width="match_parent"
+        android:layout_height="112dp"
+        android:layout_marginStart="56dp"
+        android:layout_marginEnd="56dp"
+        android:layout_marginTop="126dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:visibility="gone" />
 
     <!-- The single floating glass highlight that springs between tiles. -->
     <com.gathin.tvhome.GlassView

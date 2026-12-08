@@ -19,3 +19,13 @@ traces/
 *.aab
 launcher/hs_err_pid*.log
 launcher/replay_pid*.log
+
+# Home Assistant connections and local signing material must never be published.
+.private/
+*.private.json
+home-assistant.json
+smart-home.json
+smarthome-config.json
+*.jks
+*.keystore
+local.properties

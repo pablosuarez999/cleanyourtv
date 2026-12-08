@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Configurable LAN addresses cannot be listed at build time. HaClient rejects cleartext
+         except literal private/loopback IPv4, rejects redirects, and validates every request. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
